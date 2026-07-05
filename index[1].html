@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gunnam Sai Sri Vasthav — AI/ML &amp; Web Developer</title>
+<meta name="description" content="Portfolio of Gunnam Sai Sri Vasthav — Information Technology student building AI/ML and web solutions.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Background node/line motif -->
+<canvas id="bg-canvas"></canvas>
+
+<!-- Top progress bar -->
+<div class="scroll-progress"><div class="scroll-progress-bar" id="scrollBar"></div></div>
+
+<!-- Nav -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-brand">svasthav<span class="cursor-blink">_</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about"><span class="nav-num">01</span>about</a>
+      <a href="#skills"><span class="nav-num">02</span>skills</a>
+      <a href="#experience"><span class="nav-num">03</span>experience</a>
+      <a href="#projects"><span class="nav-num">04</span>projects</a>
+      <a href="#resume"><span class="nav-num">05</span>resume</a>
+      <a href="#contact"><span class="nav-num">06</span>contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-inner">
+      <div class="terminal-window hero-terminal">
+        <div class="terminal-titlebar">
+          <div class="tl-dots"><span></span><span></span><span></span></div>
+          <span class="tl-title">whoami.sh</span>
+        </div>
+        <div class="terminal-body" id="terminalBody">
+          <p class="tl-line"><span class="tl-prompt">guest@portfolio</span><span class="tl-colon">:~$</span> <span id="typedCommand"></span></p>
+          <div id="typedOutput" class="tl-output"></div>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <span class="eyebrow">// information technology · b.tech</span>
+        <h1 class="hero-name">Gunnam Sai Sri Vasthav</h1>
+        <p class="hero-role">AI/ML &amp; Web Developer <span class="dot-sep">·</span> Building models that ship, not just notebooks that run</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="assets/resume.pdf" download class="btn btn-ghost">Download Résumé ↓</a>
+        </div>
+        <div class="hero-links">
+          <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:vasthavgunnam64@gmail.com">Email</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-cue">scroll <span>↓</span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="section-head">
+      <span class="section-num">01</span>
+      <h2>About</h2>
+    </div>
+    <div class="about-grid">
+      <p class="about-text">
+        I'm an Information Technology undergraduate at <strong>Anil Neerukonda Institute of Technology and Sciences</strong>,
+        Visakhapatnam, with a sharp interest in artificial intelligence, machine learning, and full-stack web development.
+        I like taking models out of notebooks and putting them behind real interfaces — a disease classifier someone can
+        actually upload a photo to, a dashboard someone can actually click through. Currently exploring deep learning
+        architectures, Flask backends, and where the two meet.
+      </p>
+      <div class="education-track">
+        <div class="edu-item">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <span class="edu-date">Nov 2022 — Present</span>
+            <h3>B.Tech, Information Technology</h3>
+            <p>Anil Neerukonda Institute of Technology and Sciences, Visakhapatnam</p>
+            <span class="edu-tag">CGPA 8.83 / 10.0</span>
+          </div>
+        </div>
+        <div class="edu-item">
+          <div class="edu-dot"></div>
+          <div class="edu-content">
+            <span class="edu-date">Jun 2019 — Apr 2021</span>
+            <h3>Board of Intermediate (MPC)</h3>
+            <p>Tirumala Junior College, Rajahmundry</p>
+            <span class="edu-tag">960 / 1000</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="section-head">
+      <span class="section-num">02</span>
+      <h2>Skills</h2>
+      <p class="section-sub">// rendered as layers, the way it'd flow through a model</p>
+    </div>
+    <div class="nn-diagram" id="nnDiagram">
+      <div class="nn-layer" data-layer="input">
+        <span class="nn-layer-label">input</span>
+        <div class="nn-chip-row">
+          <span class="chip chip-lang">C</span>
+          <span class="chip chip-lang">Python</span>
+        </div>
+      </div>
+      <div class="nn-layer" data-layer="hidden1">
+        <span class="nn-layer-label">backend / web</span>
+        <div class="nn-chip-row">
+          <span class="chip">Flask</span>
+          <span class="chip">HTML</span>
+          <span class="chip">CSS</span>
+          <span class="chip">JavaScript</span>
+        </div>
+      </div>
+      <div class="nn-layer" data-layer="hidden2">
+        <span class="nn-layer-label">tools &amp; data</span>
+        <div class="nn-chip-row">
+          <span class="chip">VS Code</span>
+          <span class="chip">Git / GitHub</span>
+          <span class="chip">Google Colab</span>
+          <span class="chip">Jupyter</span>
+          <span class="chip">MySQL</span>
+        </div>
+      </div>
+      <div class="nn-layer" data-layer="output">
+        <span class="nn-layer-label">output</span>
+        <div class="nn-chip-row">
+          <span class="chip chip-accent">Communication</span>
+          <span class="chip chip-accent">Leadership</span>
+          <span class="chip chip-accent">Problem-solving</span>
+        </div>
+      </div>
+      <svg class="nn-lines" id="nnLines"></svg>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section">
+    <div class="section-head">
+      <span class="section-num">03</span>
+      <h2>Experience</h2>
+    </div>
+    <div class="commit-log">
+      <div class="commit-item">
+        <div class="commit-marker"></div>
+        <div class="commit-content">
+          <div class="commit-top">
+            <h3>Salesforce Developer</h3>
+            <span class="commit-date">May 2025 — Jul 2025</span>
+          </div>
+          <span class="commit-org">Smart Bridge</span>
+          <ul class="commit-list">
+            <li>Developed a Salesforce-based application to automate matching of surplus food sources with beneficiaries, reducing food waste.</li>
+            <li>Built dashboards for managing venue data and tracking task workflows in a structured interface.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="cert-row">
+      <span class="cert-badge">Cloud Computing — NPTEL</span>
+      <span class="cert-badge">AI/ML for Geodata Analysis — ISRO</span>
+      <span class="cert-badge">Gen-AI Career Essentials — Microsoft &amp; LinkedIn</span>
+      <span class="cert-badge">Intro to Data Science — Google Careers</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="section-head">
+      <span class="section-num">04</span>
+      <h2>Projects</h2>
+    </div>
+    <div class="project-grid">
+
+      <article class="code-window">
+        <div class="terminal-titlebar">
+          <div class="tl-dots"><span></span><span></span><span></span></div>
+          <span class="tl-title">fruit_disease_detector.py</span>
+        </div>
+        <div class="code-body">
+          <h3>AI-Powered Fruit Disease Detection &amp; Pesticide Recommendation</h3>
+          <p>Deep learning system that detects fruit diseases from uploaded images and recommends treatment — from raw image to real-time prediction.</p>
+          <ul>
+            <li>MobileNetV3-based CNN for multi-class disease recognition, tuned for accuracy</li>
+            <li>Image preprocessing &amp; augmentation to improve generalization</li>
+            <li>Flask web app for image upload and real-time inference</li>
+            <li>End-to-end pipeline: upload → predict → diagnose</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">Flask</span><span class="tag">MobileNetV3</span><span class="tag">Deep Learning</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="code-window">
+        <div class="terminal-titlebar">
+          <div class="tl-dots"><span></span><span></span><span></span></div>
+          <span class="tl-title">railway_management.java</span>
+        </div>
+        <div class="code-body">
+          <h3>Railway Management System</h3>
+          <p>Academic project exploring database-driven application design and core software architecture.</p>
+          <ul>
+            <li>Simulated booking and schedule management with core Java concepts</li>
+            <li>Applied MySQL concepts to model CRUD operations and data storage</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Java</span><span class="tag">MySQL</span><span class="tag">Academic</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="code-window">
+        <div class="terminal-titlebar">
+          <div class="tl-dots"><span></span><span></span><span></span></div>
+          <span class="tl-title">weather_app.py</span>
+        </div>
+        <div class="code-body">
+          <h3>Weather App</h3>
+          <p>Python application for real-time, location-based weather lookups.</p>
+          <ul>
+            <li>Fetches live data via the OpenWeatherMap API</li>
+            <li>Location-based search with temperature and humidity detail</li>
+            <li>Handles invalid input and API failures gracefully</li>
+          </ul>
+          <div class="tag-row">
+            <span class="tag">Python</span><span class="tag">OpenWeatherMap API</span>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="coding-profiles">
+      <a href="https://leetcode.com/" target="_blank" rel="noopener" class="profile-link">LeetCode <span class="profile-handle">Vasthav Gunnam</span></a>
+      <a href="https://hackerrank.com/" target="_blank" rel="noopener" class="profile-link">HackerRank <span class="profile-handle">Vasthav Gunnam</span></a>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="section">
+    <div class="section-head">
+      <span class="section-num">05</span>
+      <h2>Résumé</h2>
+    </div>
+    <div class="resume-panel">
+      <div class="resume-preview">
+        <embed src="assets/resume.pdf" type="application/pdf" class="resume-embed" />
+      </div>
+      <div class="resume-side">
+        <p>Full résumé — education, experience, projects, and certifications in one file.</p>
+        <a href="assets/resume.pdf" download class="btn btn-primary">Download PDF ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="section-head">
+      <span class="section-num">06</span>
+      <h2>Contact</h2>
+      <p class="section-sub">// send a message, or reach out directly</p>
+    </div>
+    <div class="contact-grid">
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <label for="cf-name">name</label>
+          <input type="text" id="cf-name" name="name" required placeholder="jane doe">
+        </div>
+        <div class="form-row">
+          <label for="cf-email">email</label>
+          <input type="email" id="cf-email" name="email" required placeholder="jane@email.com">
+        </div>
+        <div class="form-row">
+          <label for="cf-message">message</label>
+          <textarea id="cf-message" name="message" rows="5" required placeholder="let's talk about..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message →</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+      <div class="contact-direct">
+        <a href="mailto:vasthavgunnam64@gmail.com" class="contact-line">
+          <span class="contact-label">email</span>
+          <span class="contact-value">vasthavgunnam64@gmail.com</span>
+        </a>
+        <a href="tel:+918186880229" class="contact-line">
+          <span class="contact-label">phone</span>
+          <span class="contact-value">+91 81868 80229</span>
+        </a>
+        <a href="https://github.com/" target="_blank" rel="noopener" class="contact-line">
+          <span class="contact-label">github</span>
+          <span class="contact-value">github.com/</span>
+        </a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener" class="contact-line">
+          <span class="contact-label">linkedin</span>
+          <span class="contact-value">linkedin.com/in/</span>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>Built by Gunnam Sai Sri Vasthav <span class="cursor-blink">_</span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
